@@ -161,7 +161,7 @@ var movies = [
     sinopse: "During one long night, a musician and a taxi driver travel across the city while reconsidering the choices that brought them there.",
     age: "12",
     time: "1h 37min",
-    poster: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=85",
+    poster: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=85",
     categorias: ["DRAMA", "MÚSICA", "ROMANCE"],
     source: "movies/nature.mp4"
   }
